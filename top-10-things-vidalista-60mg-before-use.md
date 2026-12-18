@@ -146,14 +146,6 @@ lead to careful product checks and a conversation with a qualified
 healthcare professional---not self-prescribing or choosing a strength
 based on online claims.
 
-Read the [Vidalista 60 mg product
-information](https://pillnext.com/product/vidalista-60-mg/) alongside
-the official patient leaflet, and ask a prescriber or pharmacist whether
-the product is appropriate. Your health and safety should always come
-before convenience.
-
-------------------------------------------------------------------------
-
 *Medical information note: This article is for general educational
 purposes only. It does not diagnose erectile dysfunction, confirm the
 quality or regulatory status of any particular product, or replace
