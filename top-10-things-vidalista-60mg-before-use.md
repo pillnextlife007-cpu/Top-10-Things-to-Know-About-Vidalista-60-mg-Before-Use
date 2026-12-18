@@ -138,13 +138,6 @@ contact the prescriber rather than increasing the strength.
 A follow-up can review benefits, side effects, other medicines and
 possible underlying causes of ED.
 
-## Make an informed and safer decision
-
-Understanding tadalafil, its interactions and its risks is essential
-before considering any ED medicine. Searches for **vidalista 60** should
-lead to careful product checks and a conversation with a qualified
-healthcare professional---not self-prescribing or choosing a strength
-based on online claims.
 
 *Medical information note: This article is for general educational
 purposes only. It does not diagnose erectile dysfunction, confirm the
