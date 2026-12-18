@@ -137,10 +137,3 @@ contact the prescriber rather than increasing the strength.
 
 A follow-up can review benefits, side effects, other medicines and
 possible underlying causes of ED.
-
-
-*Medical information note: This article is for general educational
-purposes only. It does not diagnose erectile dysfunction, confirm the
-quality or regulatory status of any particular product, or replace
-advice from a doctor or pharmacist. Medicine authorisation and
-prescribing rules vary by country.*
